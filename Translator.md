@@ -1,3 +1,4 @@
+The advantage of our translator is that it uses the cache to respond faster to translations already made without going through the api but directly through the cache !
 To use the package's ``translator`` function you must first declare ``translator``:
 ```js
 const { translator } = require("dimdams")
