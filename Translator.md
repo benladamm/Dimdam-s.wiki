@@ -15,7 +15,7 @@ const { translator } = require("dimdams")
 let text = "Hi, I am using dimdam's translation !"
 let lang = "fr"
 let result = translator(text, { to: lang })
-console.log(result)
+console.log(result.text)
 ```
 what will get you:
 ```
