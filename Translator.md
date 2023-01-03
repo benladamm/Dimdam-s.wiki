@@ -5,7 +5,7 @@ const { translator } = require("dimdams")
 ```
 once done to translate your text you must use the ``translator`` function with your text and the output language:
 ```js
-translator("your text", { to: "en"})
+await translator("your text", { to: "en"})
 ```
 you need to replace ``your text`` with your text and ``en`` with the output language abbreviation.
 Exemple:
@@ -14,7 +14,7 @@ const { translator } = require("dimdams")
 
 let text = "Hi, I am using dimdam's translation !"
 let lang = "fr"
-let result = translator(text, { to: lang })
+let result = await translator(text, { to: lang })
 console.log(result.text)
 ```
 what will get you:
