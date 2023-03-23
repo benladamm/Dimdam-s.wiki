@@ -22,6 +22,15 @@ what will get you:
 Salut, j'utilise la traduction dimdam's !
 ```
 
+To use the loader you must do the following before translating your text (preferably in the main file of your project):
+```js
+const { translator } = require("dimdams")
+
+await translator.loadLanguages(["en", "es"], ["Salut", "Comment vas tu ?"])
+```
+In this code I loaded "Salut" and "Comment vas tu ?" in English and Spanish.
+You can use this code as a base and adapt it, for example, to load data from a json file in all the languages you need.
+
 List of available languages:
 ```
     af: Afrikaans,
